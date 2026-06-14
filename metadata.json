@@ -1,0 +1,6 @@
+{
+  "name": "She Can Foundation Portal",
+  "description": "An empowering platform for She Can Foundation featuring a contact submission form, interactive admin dashboard, real-time message tracking, and modern responsive layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
